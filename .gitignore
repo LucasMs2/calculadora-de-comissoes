@@ -1,0 +1,12 @@
+# Ignorar arquivos de dados (para não vazar dados reais)
+*.xlsx
+*.csv
+
+# Ignorar pastas de configuração do PyCharm e Python
+.idea/
+__pycache__/
+*.pyc
+
+# Ignorar ambiente virtual (se estiver usando)
+.venv/
+venv/
